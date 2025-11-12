@@ -1,0 +1,115 @@
+.container {
+  box-sizing: border-box;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, #434343, #000000);
+  background: #1f1c1c;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.loginContainer {
+  width: 100%;
+  max-width: 400px;
+  background-color: #2c2c2c;
+  color: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.loginContainer:hover {
+  box-shadow: 0px 0px 15px #ffffff50;
+}
+
+.title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input[type="text"],
+input[type="password"] {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #3d3d3d;
+  color: white;
+  font-size: 14px;
+  outline: none;
+}
+
+input::placeholder {
+  color: #bbbbbb;
+}
+
+label {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.passwordCont{
+    display: flex;
+    justify-content: space-between;
+}
+
+input[type="checkbox"]{
+    position: relative;
+    left: 70px;
+    top: 1px;
+}
+
+.submitBtn {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #47a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submitBtn:disabled {
+  background-color: #888;
+  cursor: not-allowed;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background-color: rgb(33, 226, 104);
+}
+
+.showPass{
+  position: relative;
+  top: 18px;
+}
+
+.feedback {
+  margin-top: 15px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.feedback.error {
+  color: #ff6b6b;
+}
+
+.feedback.success {
+  color: #6bff95;
+}
+
+.redirect {
+  margin-top: 20px;
+  font-size: 14px;
+  text-align: center;
+}

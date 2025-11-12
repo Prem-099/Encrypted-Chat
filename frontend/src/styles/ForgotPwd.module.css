@@ -1,0 +1,92 @@
+.container{
+    box-sizing: border-box;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #434343, #000000);
+}
+
+.resetCont {
+  width: 100%;
+  max-width: 400px;
+  background-color: #2c2c2c;
+  color: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.resetCont:hover{
+    box-shadow: 0px 0px 15px #ffffff50;
+}
+
+.title{
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+.info{
+    position: relative;
+    left: 2px;
+    text-align:left;
+    color: #ccc;
+    margin-bottom:20px ;
+}
+
+input[type="email"]{
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #3d3d3d;
+  color: white;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+input::placeholder {
+  color: #bbbbbb;
+}
+
+label {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.feedback{
+    color: red;
+    text-align: center;
+}
+
+.submitBtn {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #47a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submitBtn:disabled {
+  background-color: #888;
+  cursor: not-allowed;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background-color: rgb(33, 226, 104);
+}

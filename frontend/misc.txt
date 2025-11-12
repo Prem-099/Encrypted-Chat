@@ -1,0 +1,9 @@
+
+      <button onClick={initiateKey}>Initiate Key Exchange</button>
+
+
+        {!connected && <button onClick={connect}>Connect</button>}
+
+
+        {connected && <button onClick={() => setStatus("Connected")}>Refresh</button>}
+
